@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Task1_PingPong/Task1_PingPong.csproj" />
+  <Project Path="Task2_Deadlock/Task2_Deadlock.csproj" />
+  <Project Path="Task3A_ReorderedBlocking/Task3A_ReorderedBlocking.csproj" />
+  <Project Path="Task3B_NonBlocking/Task3B_NonBlocking.csproj" />
+  <Project Path="Task4_Ring/Task4_Ring.csproj" />
+</Solution>
