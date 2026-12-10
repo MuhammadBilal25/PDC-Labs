@@ -1,0 +1,7 @@
+device: Intel(R) UHD Graphics (OpenCL), n=16777216, 100 launches per block size
+csv,block_size,grid_size,kernel_ms,bandwidth_GBps,correct
+csv,32,524288,13.6018,14.8,YES
+csv,128,131072,13.1914,15.3,YES
+csv,256,65536,13.4628,15.0,YES
+# block size 512 skipped: this device allows at most 256 threads per group
+# block size 1024 skipped: this device allows at most 256 threads per group
