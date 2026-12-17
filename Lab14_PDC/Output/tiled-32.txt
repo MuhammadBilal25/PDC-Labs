@@ -1,0 +1,5 @@
+available: CPUAccelerator (CPU)
+available: Intel(R) UHD Graphics 630 (OpenCL)
+device: Intel(R) UHD Graphics 630 (OpenCL)
+tile: 32x32, threads: 1024, shared bytes: 8192
+Unsupported launch: device permits 256 threads and 65536 shared bytes per group.

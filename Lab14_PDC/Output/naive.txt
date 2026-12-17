@@ -1,0 +1,9 @@
+available: CPUAccelerator (CPU)
+available: Intel(R) UHD Graphics 630 (OpenCL)
+device: Intel(R) UHD Graphics 630 (OpenCL)
+block: 16x16
+csv,N,kernel_ms,GFLOPS,correct
+csv,256,1.023,32.8,YES
+csv,512,12.361,21.7,YES
+csv,1024,98.667,21.8,YES
+csv,2048,1103.518,15.6,YES

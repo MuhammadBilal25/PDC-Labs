@@ -1,0 +1,20 @@
+Task 3 - Checkpointing design calculations
+System MTBF: 40,500 s (11.25 h)
+
+Table A - Ideal checkpoint write cost
+Shared file system: 549.76 GB at 20 GB/s = 27.488 s
+Local SSD per node: 8.59 GB at 2 GB/s = 4.295 s
+
+Table B - Modeled waste using the local SSD write cost
+Interval               Seconds   Writing %   Lost work %    Total %
+10 minutes              600.00       0.716         0.741      1.457
+30 minutes             1800.00       0.239         2.222      2.461
+Young (minimum)         589.82       0.728         0.728      1.456
+4 hours               14400.00       0.030        17.778     17.808
+
+Recommended design: coordinated checkpoints on the shared file system.
+Interval: 1492.15 s (24.87 min)
+Modeled waste: 3.68%
+Commit a manifest after every rank has flushed its shard.
+After a node failure, validate and restore the newest committed generation.
+These estimates exclude restart, reload, and replication costs.

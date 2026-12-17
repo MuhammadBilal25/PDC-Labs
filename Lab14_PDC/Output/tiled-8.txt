@@ -1,0 +1,6 @@
+available: CPUAccelerator (CPU)
+available: Intel(R) UHD Graphics 630 (OpenCL)
+device: Intel(R) UHD Graphics 630 (OpenCL)
+tile: 8x8, threads: 64, shared bytes: 512
+csv,N,naive_ms,tiled_ms,speedup,naive_GFLOPS,tiled_GFLOPS,correct
+csv,2048,1252.455,912.704,1.37,13.7,18.8,YES

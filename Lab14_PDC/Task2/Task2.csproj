@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(ILGPUAssembly)' == ''">
+    <PackageReference Include="ILGPU" Version="1.5.3" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(ILGPUAssembly)' != ''">
+    <Reference Include="ILGPU" HintPath="$(ILGPUAssembly)" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../Benchmark.cs" Link="Benchmark.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,4 @@
+starting from iteration 0
+checkpoint at iteration 10000000
+checkpoint at iteration 20000000
+Process forcibly terminated after the second checkpoint.
